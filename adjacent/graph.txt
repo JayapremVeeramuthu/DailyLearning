@@ -1,0 +1,29 @@
+dfs stack lifoo 
+level by level branch to branch
+it finds any root to reach the target 
+high memory 
+low (only current path )
+speed often faster far targets
+
+solving puzzles
+topological sort 
+cycle detection 
+strongly connected components
+maze tracker 
+it digs deeper which implies back tracking 
+it uses stack and recursion 
+
+\bfs
+
+bfs problem network queue fifo 
+
+high (stores all node at current level)
+
+speed often slower for deep targets
+
+shortest path algorithm 
+social networking sites (friend of friend )
+peer to peer networks 
+
+
+How many disconnected graph existed     
